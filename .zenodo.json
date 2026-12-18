@@ -1,0 +1,15 @@
+{
+  "title": "CreepPINN: code and synthetic-field generator for creep-constrained reconstruction of borehole inclinometer displacement fields",
+  "upload_type": "software",
+  "description": "Code accompanying the manuscript 'Borehole inclinometer displacement field reconstruction using a creep-constrained neural network: a case study in Ningming, China' (Environmental Earth Sciences, under review). Includes the CreepPINN network and training protocol, the synthetic-field generator (scenarios S1-S5) with its noise model, conventional derivative baselines, and the scripts used for the synthetic and field experiments. Field inclinometer readings are not included and are available from the corresponding author on reasonable request.",
+  "creators": [
+    {"name": "Zhao, Ya", "affiliation": "School of Computer Science and Engineering, Hunan University of Information Technology"},
+    {"name": "Li, Youjun", "affiliation": "Guangxi Transportation Science and Technology Group Co., Ltd"},
+    {"name": "Zhang, Hongri", "affiliation": "Guangxi Transportation Science and Technology Group Co., Ltd"},
+    {"name": "Xu, Yang", "affiliation": "School of International Business, Hunan University of Information Technology"},
+    {"name": "Peng, Zhenya", "affiliation": "School of Management, Hunan University of Information Technology"},
+    {"name": "Huang, Juan", "affiliation": "School of Management, Hunan University of Information Technology"}
+  ],
+  "license": "MIT",
+  "keywords": ["physics-informed neural network", "borehole inclinometer", "landslide", "Burgers creep", "synthetic benchmark"]
+}
