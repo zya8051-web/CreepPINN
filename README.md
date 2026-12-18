@@ -1,5 +1,7 @@
 # CreepPINN
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25379377.svg)](https://doi.org/10.5281/zenodo.25379377)
+
 Code and synthetic-field generator for the manuscript
 *Borehole inclinometer displacement field reconstruction using a creep-constrained neural network: a case study in Ningming, China* (Environmental Earth Sciences, under review).
 
@@ -82,7 +84,11 @@ python revision/run_ceemdan.py 4 field
 
 ## Citation
 
-If you use this code, please cite the paper (reference to be added on publication) and the archived release (Zenodo DOI to be added).
+If you use this code, please cite the paper (reference to be added on publication) and the archived release:
+
+Zhao Y, Li Y, Zhang H, Xu Y, Peng Z, Huang J (2026) CreepPINN: code and synthetic-field generator for creep-constrained reconstruction of borehole inclinometer displacement fields (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25379377
+
+The concept DOI https://doi.org/10.5281/zenodo.25379376 always resolves to the latest version.
 
 ## License
 
